@@ -11,3 +11,6 @@ data/*.tmp
 out/
 *.log
 .vscode/
+
+.wrangler/
+.dev.vars*

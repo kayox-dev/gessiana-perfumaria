@@ -1,14 +1,14 @@
 "use client";
 import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
-import { collections } from "./content";
+import { brands, collections } from "./content";
 export default function Featured({ products, renderCard, browse }) {
   const [category, setCategory] = useState("");
   const candidates = products.filter(
     (p) => !category || p.category === category,
   );
   const picks = [];
-  for (const brand of ["Natura", "O Boticário", "Eudora"]) {
+  for (const brand of brands) {
     const product =
       candidates.find((p) => p.brand === brand && p.image) ||
       candidates.find((p) => p.brand === brand);

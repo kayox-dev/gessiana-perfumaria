@@ -131,6 +131,14 @@ try {
       .toLowerCase()
       .includes("eudora"),
   );
+  await page.getByRole("button", { name: "Ver produtos O.U.i" }).click();
+  await page.getByLabel("Buscar no catálogo").fill("oui scapin intense");
+  const card = page.locator("#catalogo .productCard").first();
+  await card.getByText("Ver detalhes").click();
+  await page.getByRole("button", { name:"Adicionar à sacola" }).click();
+  const order = new URL(await page.getByText("Enviar pedido pelo WhatsApp").getAttribute("href"));
+  assert.match(order.searchParams.get("text"), /O\.U\.I[\s\S]*Scapin 245 Intense/);
+  assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   assert.deepEqual(errors, []);
   console.log(
     "Desktop e celular: navegação, carrosséis, filtros, busca, detalhes, sacola persistente, variações e link do WhatsApp conferidos.",

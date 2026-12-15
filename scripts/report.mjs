@@ -1,3 +1,4 @@
+import { brands } from "../components/content.js";
 import { readFile, writeFile } from "node:fs/promises";
 const db = JSON.parse(await readFile("data/products.json"));
 const lines = JSON.parse(await readFile("data/collections-audit.json"));
@@ -16,7 +17,7 @@ const report = [
   "| Marca | Produtos | Linhas cadastradas |",
   "|---|---:|---|",
 ];
-for (const brand of ["Natura", "O Boticário", "Eudora"]) {
+for (const brand of brands) {
   const rows = db.filter((p) => p.brand === brand);
   report.push(
     "| " +

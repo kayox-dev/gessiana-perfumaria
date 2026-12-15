@@ -1,6 +1,6 @@
 # Conferência do catálogo
 
-683 fichas cadastradas, 673 com fotografia. Disponibilidade inicial sob consulta.
+729 fichas cadastradas, 719 com fotografia. Disponibilidade inicial sob consulta.
 
 Veja também a [auditoria da atualização](AUDITORIA.md).
 
@@ -11,6 +11,7 @@ Veja também a [auditoria da atualização](AUDITORIA.md).
 | Natura | 338 | Alta Perfumaria Natura, Aura, Biografia, Chronos, Ekos, Erva Doce, Essencial, Faces, Hoje, Humor, Ilía, Kaiak, Kriska, Lumina, Luna, Mamãe e Bebê, Natura Homem, Naturé, Revelar, Shiraz, Sintonia, Sr. N, Sève, Tododia, Una, Urbano, Águas |
 | O Boticário | 242 | Accordes, Acessórios, Arbo, Boti Baby, Botica 214, Boticollection, Botik, Celebre, Clash, Coffee, Cuide-se Bem, Dr. Botica, Dream, Egeo, Elysée, Floratta, Glamour, Her Code, Insensatez, Intense, Lily, Liz, MEN, Make B., Malbec, Match, Nativa SPA, Quasar, Sophie, The Blend, Uomini, Zaad, o Boticário |
 | Eudora | 103 | Chic, Club 6, Diva, Eudora, Eudora H, Glam, Imensi, Impression, Instance, Intention For Man, Kiss Me, La Victorie, Lyra, Magnific, Neo Dermo Etage, Niina Secrets, Pulse, Rouge, Royal, Siàge, Soul, Velvet, Volpe |
+| O.U.i | 46 | Désir Parisien 750, Hôtel de Ville 193, Iconique 001, Jardin de Grasse, La Collection, La Jonquille, La Villette 470, La Violette, Le Charmeur 250, Le Flâneur 020, L’Amour-Esse 142, L’Expérience 706, L’Hysope, L’Or de Méditerranée, Madeleine 862, Mon Amie 037, Mystère Royal 084, Paradis Rouge, Rivière Bleue, Scapin 245, Élégance Royale 115 |
 
 ## Cobertura a complementar
 
@@ -100,6 +101,27 @@ A pesquisa por linha encontrou fichas individuais. A enumeração integral dos p
 | Eudora | Chic | 3 |
 | Eudora | Pulse | 4 |
 | Eudora | Royal | 2 |
+| O.U.i | L’Amour-Esse 142 | 3 |
+| O.U.i | Madeleine 862 | 5 |
+| O.U.i | L’Expérience 706 | 3 |
+| O.U.i | Iconique 001 | 4 |
+| O.U.i | Paradis Rouge | 2 |
+| O.U.i | Rivière Bleue | 2 |
+| O.U.i | Élégance Royale 115 | 1 |
+| O.U.i | Mystère Royal 084 | 1 |
+| O.U.i | Scapin 245 | 4 |
+| O.U.i | La Collection | 1 |
+| O.U.i | L’Or de Méditerranée | 2 |
+| O.U.i | Jardin de Grasse | 4 |
+| O.U.i | Mon Amie 037 | 2 |
+| O.U.i | Le Flâneur 020 | 1 |
+| O.U.i | Désir Parisien 750 | 2 |
+| O.U.i | Le Charmeur 250 | 1 |
+| O.U.i | La Villette 470 | 2 |
+| O.U.i | Hôtel de Ville 193 | 3 |
+| O.U.i | La Violette | 1 |
+| O.U.i | La Jonquille | 1 |
+| O.U.i | L’Hysope | 1 |
 
 ## Pendências por produto
 

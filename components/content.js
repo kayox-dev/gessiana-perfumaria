@@ -1,4 +1,4 @@
-export const brands = ["Natura", "O Boticário", "Eudora"];
+export const brands = ["Natura", "O Boticário", "Eudora", "O.U.i"];
 export const collections = [
   ["Perfumaria", "perfumaria", "Fragrâncias e colônias"],
   ["Corpo e banho", "seve", "Hidratação e banho"],
@@ -41,7 +41,9 @@ export const normalize = (s) =>
   s
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase();
+    .toLowerCase()
+    .replace(/\bo\.?u\.?i\b/g, "oui")
+    .replace(/[’']/g, "");
 export function matches(p, q) {
   const hay = normalize(
     [

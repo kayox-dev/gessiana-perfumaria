@@ -2,7 +2,7 @@
 
 [Visitar a loja](https://gessiana-perfumaria.auralbatch8.chatgpt.site) · [Ver a versão para celular](docs/gessiana-mobile.png) · [Consultar a auditoria](AUDITORIA.md)
 
-Vitrine responsiva com 683 produtos de Natura, O Boticário e Eudora. O cliente pesquisa por marca, linha ou nota olfativa, escolhe as variações e monta a sacola. Ao finalizar, o site prepara uma mensagem para consultar preços e disponibilidade pelo WhatsApp.
+Vitrine responsiva com 729 produtos de Natura, O Boticário, Eudora e O.U.i. O cliente pesquisa por marca, linha ou nota olfativa, escolhe as variações e monta a sacola. Ao finalizar, o site prepara uma mensagem para consultar preços e disponibilidade pelo WhatsApp.
 
 [![Página inicial da Gessiana com a coleção Essencial Único e atalhos para as três marcas](docs/gessiana-desktop.png)](https://gessiana-perfumaria.auralbatch8.chatgpt.site)
 
@@ -30,6 +30,8 @@ npm run dev
 ```
 
 O endereço local padrão é http://localhost:3000. Para publicar em um serviço com suporte a Next.js, use `npm run build` e `npm start`. Também é possível importar o repositório na Vercel. O WhatsApp comercial está em [config/store.js](config/store.js).
+
+A compilação estática para Cloudflare Pages usa a variável de ambiente STATIC_EXPORT=1 com npm run build e gera o diretório out. A [conferência da O.U.i](OUI.md) registra as apresentações cadastradas.
 
 ## Gerenciar o catálogo
 

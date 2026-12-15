@@ -62,7 +62,7 @@ try {
       if (typeof p[key] !== "string" || !p[key].trim())
         throw new Error("Campo obrigatório em " + p.id + ": " + key);
     if (
-      !["Natura", "O Boticário", "Eudora"].includes(p.brand) ||
+      !["Natura", "O Boticário", "Eudora", "O.U.i"].includes(p.brand) ||
       !["consultar", "disponível", "indisponível"].includes(p.status)
     )
       throw new Error("Marca ou status inválido");

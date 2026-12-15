@@ -51,8 +51,9 @@ const flags = (p) => [
   ...(/infantil|bebê|boti baby|dr. botica/i.test(p.name + " " + p.line)
     ? ["Infantil"]
     : []),
-  ...(/masculino/i.test(p.name) ? ["Masculino"] : []),
-  ...(/feminino/i.test(p.name) ? ["Feminino"] : []),
+  ...["Masculino", "Feminino", "Unissex"].filter((profile) =>
+    p.features.includes("Perfil: " + profile) || p.name.toLowerCase().includes(profile.toLowerCase()),
+  ),
   ...(/vegano/i.test(p.features.join(" ")) ? ["Vegano"] : []),
 ];
 function Logo() {
@@ -91,7 +92,7 @@ function Brand({ brand }) {
       ) : brand === "O Boticário" ? (
         "oBoticário"
       ) : (
-        "EUDORA"
+        brand === "Eudora" ? "EUDORA" : brand
       )}
     </span>
   );
@@ -108,6 +109,7 @@ function ProductCard({ p, onAdd }) {
       <Link className="productName" href={"/produto/" + p.id}>
         {p.name}
       </Link>
+      {p.status === "indisponível" && <small>Indisponível</small>}
       <div className="cardBottom">
         <Link href={"/produto/" + p.id}>
           Ver detalhes <ArrowUpRight size={13} />
@@ -699,6 +701,7 @@ export default function Storefront({ productId }) {
                         [
                           "Feminino",
                           "Masculino",
+                          "Unissex",
                           "Infantil",
                           "Refil",
                           "Vegano",

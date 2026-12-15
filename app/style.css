@@ -372,7 +372,7 @@ h2 em {
 .brandRow {
   height: 82px;
   display: grid;
-  grid-template-columns: 1.15fr 1fr 1fr 1fr;
+  grid-template-columns: 1.15fr repeat(4, 1fr);
   align-items: center;
 }
 .brandRow > button {
@@ -395,6 +395,10 @@ h2 em {
 .brand1 {
   font: 500 31px/1 var(--serif);
   letter-spacing: -0.065em;
+}
+.brand3 {
+  font: 500 30px/1 var(--serif);
+  letter-spacing: 0.055em;
 }
 .brand2 {
   font: 500 24px/1 var(--serif);
@@ -870,7 +874,7 @@ footer a {
     min-height: 430px;
   }
   .brandRow {
-    grid-template-columns: 0.95fr 1fr 1fr 1fr;
+    grid-template-columns: 0.95fr repeat(4, 1fr);
   }
   .brandRow .eyebrow {
     font-size: 8px;
@@ -955,7 +959,7 @@ footer a {
     width: 23px;
   }
   .brandRow {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     height: auto;
     padding: 13px 0 17px;
     row-gap: 9px;
@@ -967,10 +971,11 @@ footer a {
   .brandRow > button {
     min-height: 24px;
   }
-  .brandRow > button:nth-child(2) {
+  .brandRow > button:nth-child(even) {
     border-left: none;
   }
   .brand0,
+  .brand3,
   .brand1 {
     font-size: 25px;
   }

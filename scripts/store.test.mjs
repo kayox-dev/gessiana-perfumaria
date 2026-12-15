@@ -12,7 +12,7 @@ test("Catálogo possui IDs únicos, marca, ficha oficial e fotos locais válidas
     assert.ok(p.size && p.name && p.category && p.line);
     assert.match(
       p.source,
-      /^https:\/\/www\.(natura|boticario|eudora)\.com\.br\//,
+      /^https:\/\/www\.(?:(?:natura|boticario|eudora)\.com\.br|ouiparis\.com)\//,
     );
     assert.doesNotMatch(
       [p.name, p.description, ...p.features].join(" "),
@@ -120,5 +120,16 @@ test("Links anteriores apontam para uma ficha única", () => {
   for (const [from, to] of Object.entries(aliases)) {
     assert.ok(!products.some((p) => p.id === from));
     assert.ok(products.some((p) => p.id === to));
+  }
+});
+
+test("O.U.i aparece na busca e no pedido com a apresentação selecionada", () => {
+  const oui = products.filter(p => p.brand === "O.U.i");
+  assert.ok(oui.length > 0);
+  for(const p of oui){
+    assert.ok(matches(p, "oui") && matches(p, "O.U.I"));
+    assert.match(p.source, /^https:\/\/www\.ouiparis\.com\//);
+    const msg = orderMessage([{product:p,qty:1,variant:""}]);
+    assert.ok(msg.includes("O.U.I") && msg.includes(p.name));
   }
 });
