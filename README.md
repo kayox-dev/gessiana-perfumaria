@@ -1,10 +1,10 @@
 # Gessiana · Perfumaria & Beleza
 
-[Visitar a loja](https://gessiana-perfumaria.auralbatch8.chatgpt.site) · [Ver a versão para celular](docs/gessiana-mobile.png) · [Consultar a auditoria](AUDITORIA.md)
+[Visitar a loja](https://gessiana-perfumaria.pages.dev) · [Ver a versão para celular](docs/gessiana-mobile.png) · [Consultar a auditoria](AUDITORIA.md)
 
 Vitrine responsiva com 729 produtos de Natura, O Boticário, Eudora e O.U.i. O cliente pesquisa por marca, linha ou nota olfativa, escolhe as variações e monta a sacola. Ao finalizar, o site prepara uma mensagem para consultar preços e disponibilidade pelo WhatsApp.
 
-[![Página inicial da Gessiana com a coleção Essencial Único e atalhos para as três marcas](docs/gessiana-desktop.png)](https://gessiana-perfumaria.auralbatch8.chatgpt.site)
+[![Página inicial da Gessiana com a coleção Essencial Único e atalhos para as três marcas](docs/gessiana-desktop.png)](https://gessiana-perfumaria.pages.dev)
 
 ## Experimente na loja
 
