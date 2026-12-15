@@ -1,0 +1,13 @@
+node_modules/
+.next/
+data/.import.lock
+data/*.tmp
+
+
+.env*
+!.env.example
+.vercel/
+.openai/
+out/
+*.log
+.vscode/

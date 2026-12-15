@@ -1,0 +1,576 @@
+[
+  {
+    "brand": "Natura",
+    "line": "Luna",
+    "reference": "https://www.natura.com.br/c/luna",
+    "count": 25,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Kaiak",
+    "reference": "https://www.natura.com.br/c/kaiak",
+    "count": 33,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Essencial",
+    "reference": "https://www.natura.com.br/c/essencial",
+    "count": 41,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Natura Homem",
+    "reference": "https://www.natura.com.br/c/homem",
+    "count": 22,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Tododia",
+    "reference": "https://static.natura.com.br/static/downloads/20180411-FAQ-Atualizada.pdf#page=1",
+    "count": 34,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Humor",
+    "reference": "https://www.natura.com.br/c/promocoes",
+    "count": 26,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Ilía",
+    "reference": "https://www.natura.com.br/c/ilia",
+    "count": 12,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Kriska",
+    "reference": "https://www.natura.com.br/p/desodorante-colonia-kriska-100-ml/NATBRA-104014",
+    "count": 16,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Lumina",
+    "reference": "https://www.natura.com.br/p/condicionador-forca-e-reparacao-molecular-lumina-300-ml/NATBRA-164517",
+    "count": 7,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Chronos",
+    "reference": "https://www.natura.com.br/p/chronos-concentrado-revitalizante-30ml/NATBRA-66926",
+    "count": 9,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Una",
+    "reference": "https://www.natura.com.br/c/una",
+    "count": 15,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Ekos",
+    "reference": "https://www.natura.com.br/c/ekos",
+    "count": 29,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Mamãe e Bebê",
+    "reference": "https://www.natura.com.br/c/mamae-e-bebe",
+    "count": 6,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Erva Doce",
+    "reference": "https://www.natura.com.br/c/erva-doce",
+    "count": 7,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Faces",
+    "reference": "https://www.natura.com.br/c/faces",
+    "count": 8,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Sève",
+    "reference": "https://www.natura.com.br/c/seve",
+    "count": 6,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Lily",
+    "reference": "https://www.boticario.com.br/produto/desodorante-antitranspirante-aerosol-lily-125ml-v9",
+    "count": 16,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Floratta",
+    "reference": "https://www.boticario.com.br/produto/floratta-red-blossom-desodorante-colonia-10ml",
+    "count": 20,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Egeo",
+    "reference": "https://www.boticario.com.br/produto/egeo-original-desodorante-colonia-90ml-v3",
+    "count": 19,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Malbec",
+    "reference": "https://www.boticario.com.br/produto/malbec-x-desodorante-colonia-10ml/",
+    "count": 19,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Coffee",
+    "reference": "https://www.boticario.com.br/produto/coffe-woman-unique-desodorante-colonia-10ml",
+    "count": 16,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Zaad",
+    "reference": "https://www.boticario.com.br/zaad",
+    "count": 7,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Arbo",
+    "reference": "https://www.boticario.com.br/produto/arbo-desodorante-colonia-100ml-v4",
+    "count": 8,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Quasar",
+    "reference": "https://www.boticario.com.br/todos-os-produtos",
+    "count": 6,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Match",
+    "reference": "https://www.boticario.com.br/produto/spray-fluido-de-brilho-capilar-match-hidratacao-e-brilho-100ml/",
+    "count": 9,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Cuide-se Bem",
+    "reference": "https://www.boticario.com.br/cuide-se-bem/",
+    "count": 13,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "The Blend",
+    "reference": "https://www.boticario.com.br/parcerias",
+    "count": 4,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Nativa SPA",
+    "reference": "https://www.boticario.com.br/nativa-spa/corpo-e-banho/oleo-corporal",
+    "count": 13,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Make B.",
+    "reference": "https://www.boticario.com.br/produto/b82536-corretivo-liquido-make-b-effect-70-57-ml/",
+    "count": 7,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Intense",
+    "reference": "https://www.boticario.com.br/intense/",
+    "count": 3,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "MEN",
+    "reference": "https://www.boticario.com.br/produto/men-desodorante-colonia-100ml",
+    "count": 2,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Botik",
+    "reference": "https://www.boticario.com.br/produto/solucao-desincrustante-acido-glicolico-botik-200ml",
+    "count": 3,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Boticollection",
+    "reference": "https://www.boticario.com.br/produto/cecita-desodorante-colonia-boticollection-100ml",
+    "count": 8,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Boti Baby",
+    "reference": "https://www.boticario.com.br/produto/sabonete-liquido-de-glicerina-boti-baby-200ml",
+    "count": 8,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Dr. Botica",
+    "reference": "https://www.boticario.com.br/dr-botica",
+    "count": 4,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Eudora",
+    "line": "Impression",
+    "reference": "https://www.eudora.com.br/impression/perfumaria/",
+    "count": 3,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Eudora",
+    "line": "La Victorie",
+    "reference": "https://www.eudora.com.br/la-victorie",
+    "count": 2,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Eudora",
+    "line": "Volpe",
+    "reference": "https://www.eudora.com.br/produto/colonia-desodorante-volpe-100ml",
+    "count": 4,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Eudora",
+    "line": "Club 6",
+    "reference": "https://www.eudora.com.br/club-6",
+    "count": 7,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Eudora",
+    "line": "Velvet",
+    "reference": "https://www.eudora.com.br/velvet",
+    "count": 5,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Eudora",
+    "line": "Rouge",
+    "reference": "https://www.eudora.com.br/produto/eudora-rouge-eau-de-parfum-75ml-v3",
+    "count": 2,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Eudora",
+    "line": "Instance",
+    "reference": "https://www.eudora.com.br/produto/sabonete-liquido-perfumado-instance-frutas-vermelhas-75ml",
+    "count": 16,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Eudora",
+    "line": "Siàge",
+    "reference": "https://www.eudora.com.br/produto/tonico-capilar-siage-men-estimula-o-crescimento-100ml",
+    "count": 8,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Eudora",
+    "line": "Neo Dermo Etage",
+    "reference": "https://www.eudora.com.br/eudora-produtos",
+    "count": 1,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Eudora",
+    "line": "Glam",
+    "reference": "https://www.eudora.com.br/SITE-TODO",
+    "count": 2,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Eudora",
+    "line": "Niina Secrets",
+    "reference": "https://www.eudora.com.br/produto/niina-secrets-desodorante-colonia-100ml",
+    "count": 5,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Eudora",
+    "line": "Soul",
+    "reference": "https://www.eudora.com.br/soul/",
+    "count": 1,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Eudora",
+    "line": "Eudora H",
+    "reference": "https://www.eudora.com.br/produto/eudora-h-desodorante-colonia-100ml-v2",
+    "count": 7,
+    "coverage": "parcial"
+  },
+  {
+    "brand": "Natura",
+    "line": "Aura",
+    "reference": "https://www.natura.com.br/p/eau-de-parfum-aura-alba-dourada-75ml/NATBRA-226559",
+    "coverage": "parcial",
+    "count": 4
+  },
+  {
+    "brand": "Natura",
+    "line": "Alta Perfumaria Natura",
+    "reference": "https://www.natura.com.br/p/eau-de-parfum-natura-505-iris-priprioca-50-ml/NATBRA-151028",
+    "coverage": "parcial",
+    "count": 4
+  },
+  {
+    "brand": "Natura",
+    "line": "Naturé",
+    "reference": "https://www.natura.com.br/p/colonia-catavento-natura-nature-100-ml/NATBRA-106421",
+    "coverage": "parcial",
+    "count": 4
+  },
+  {
+    "brand": "Natura",
+    "line": "Águas",
+    "reference": "https://www.natura.com.br/p/aguas-framboesa-feminino-170-ml/NATBRA-166361",
+    "coverage": "parcial",
+    "count": 9
+  },
+  {
+    "brand": "Natura",
+    "line": "Hoje",
+    "reference": "https://www.natura.com.br/p/desodorante-colonia-hoje-masculino-100-ml/NATBRA-13692",
+    "coverage": "parcial",
+    "count": 1
+  },
+  {
+    "brand": "Natura",
+    "line": "Biografia",
+    "reference": "https://www.natura.com.br/p/desodorante-colonia-biografia-assinatura-masculino-100-ml/NATBRA-71603",
+    "coverage": "parcial",
+    "count": 12
+  },
+  {
+    "brand": "Natura",
+    "line": "Sintonia",
+    "reference": "https://www.natura.com.br/p/sintonia-noite-masculino-100-ml/NATBRA-179451",
+    "coverage": "parcial",
+    "count": 4
+  },
+  {
+    "brand": "Natura",
+    "line": "Shiraz",
+    "reference": "https://www.natura.com.br/p/desodorante-colonia-shiraz-feminino-100-ml/NATBRA-91733",
+    "coverage": "parcial",
+    "count": 1
+  },
+  {
+    "brand": "Natura",
+    "line": "Sr. N",
+    "reference": "https://www.natura.com.br/p/desodorante-colonia-sr-n-masculino-100-ml/NATBRA-30410",
+    "coverage": "parcial",
+    "count": 1
+  },
+  {
+    "brand": "Natura",
+    "line": "Urbano",
+    "reference": "https://www.natura.com.br/p/desodorante-colonia-urbano-100-ml/NATBRA-184485",
+    "coverage": "parcial",
+    "count": 1
+  },
+  {
+    "brand": "Natura",
+    "line": "Revelar",
+    "reference": "https://www.natura.com.br/p/deo-colonia-revelar-75-ml/NATBRA-77466",
+    "coverage": "parcial",
+    "count": 1
+  },
+  {
+    "brand": "O Boticário",
+    "line": "o Boticário",
+    "reference": "https://www.boticario.com.br/produto/coffee-man-spicy-oriental-especiado-desodorante-colonia-100ml/",
+    "coverage": "parcial",
+    "count": 1
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Botica 214",
+    "reference": "https://www.boticario.com.br/produto/eau-de-parfum-botica-214-sevilla-dorada-fougere-aromatico-10ml/",
+    "coverage": "parcial",
+    "count": 11
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Elysée",
+    "reference": "https://www.boticario.com.br/produto/elysee-eau-de-parfum-50ml-v2/",
+    "coverage": "parcial",
+    "count": 4
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Clash",
+    "reference": "https://www.boticario.com.br/produto/refil-clash-desodorante-colonia100ml-v2",
+    "coverage": "parcial",
+    "count": 5
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Uomini",
+    "reference": "https://www.boticario.com.br/produto/uomini-spirit-desodorante-colonia-100ml",
+    "coverage": "parcial",
+    "count": 4
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Liz",
+    "reference": "https://www.boticario.com.br/produto/liz-intenso-desodorante-colonia-100ml/",
+    "coverage": "parcial",
+    "count": 7
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Glamour",
+    "reference": "https://www.boticario.com.br/produto/glamour-secrets-black-intense-desodorante-colonia-75ml/",
+    "coverage": "parcial",
+    "count": 9
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Dream",
+    "reference": "https://www.boticario.com.br/produto/body-splash-desodorante-colonia-dream-amor-no-ar-200ml/",
+    "coverage": "parcial",
+    "count": 3
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Insensatez",
+    "reference": "https://www.boticario.com.br/produto/insensatez-desodorante-colonia-100ml-v2",
+    "coverage": "parcial",
+    "count": 1
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Celebre",
+    "reference": "https://www.boticario.com.br/produto/celebre-agora-feminino-desodorante-colonia-100ml/",
+    "coverage": "parcial",
+    "count": 5
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Sophie",
+    "reference": "https://www.boticario.com.br/produto/shimmer-splash-corpo-e-cabelo-sophie-toy-story-5-brilho-intergalactico-110ml/",
+    "coverage": "parcial",
+    "count": 4
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Her Code",
+    "reference": "https://www.boticario.com.br/produto/her-code-eau-de-parfum-50ml",
+    "coverage": "parcial",
+    "count": 1
+  },
+  {
+    "brand": "O Boticário",
+    "line": "Accordes",
+    "reference": "https://www.boticario.com.br/produto/accordes-desodorante-colonia-80ml-v2",
+    "coverage": "parcial",
+    "count": 1
+  },
+  {
+    "brand": "Eudora",
+    "line": "Imensi",
+    "reference": "https://www.eudora.com.br/produto/imensi-alive-desodorante-colonia-100ml-v2/",
+    "coverage": "parcial",
+    "count": 3
+  },
+  {
+    "brand": "Eudora",
+    "line": "Kiss Me",
+    "reference": "https://www.eudora.com.br/produto/kiss-me-again-desodorante-colonia-50ml/",
+    "coverage": "parcial",
+    "count": 6
+  },
+  {
+    "brand": "Eudora",
+    "line": "Eudora",
+    "reference": "https://www.eudora.com.br/produto/eudora-golden-eau-de-parfum-75ml/",
+    "coverage": "parcial",
+    "count": 4
+  },
+  {
+    "brand": "Eudora",
+    "line": "Diva",
+    "reference": "https://www.eudora.com.br/produto/eudora-diva-fabulosa-desodorante-colonia-100ml/",
+    "coverage": "parcial",
+    "count": 7
+  },
+  {
+    "brand": "Eudora",
+    "line": "Magnific",
+    "reference": "https://www.eudora.com.br/produto/eudora-magnific-audaz-eau-de-parfum-75ml/",
+    "coverage": "parcial",
+    "count": 5
+  },
+  {
+    "brand": "Eudora",
+    "line": "Intention For Man",
+    "reference": "https://www.eudora.com.br/produto/strong-intention-desodorante-colonia-100ml",
+    "coverage": "parcial",
+    "count": 4
+  },
+  {
+    "brand": "Eudora",
+    "line": "Lyra",
+    "reference": "https://www.eudora.com.br/produto/lyra-desodorante-colonia-75ml",
+    "coverage": "parcial",
+    "count": 2
+  },
+  {
+    "brand": "Eudora",
+    "line": "Chic",
+    "reference": "https://www.eudora.com.br/produto/colonia-desodorante-chic-95ml-v2",
+    "coverage": "parcial",
+    "count": 3
+  },
+  {
+    "brand": "Eudora",
+    "line": "Pulse",
+    "reference": "https://www.eudora.com.br/produto/pulse-boost-desodorante-colonia-100ml-v2/",
+    "coverage": "parcial",
+    "count": 4
+  },
+  {
+    "brand": "Eudora",
+    "line": "Royal",
+    "reference": "https://www.eudora.com.br/eudora-royal-desodorante-colonia-masculino-100ml/",
+    "coverage": "parcial",
+    "count": 2
+  }
+]
